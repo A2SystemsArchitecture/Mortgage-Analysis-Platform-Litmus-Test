@@ -149,3 +149,22 @@ Exemption evidence collected (official county pages):
 - Madison AL: homestead roughly $48/yr savings in most cases plus the 10% class; over-65 exempts the state portion.
 
 App finding: platform.html labels its rates "before exemptions" throughout. The app does not compute homestead exemptions. The exemption gate is therefore a spec decision (model them, or show pre-exemption tax with a clear label), not a data check alone.
+
+## Update 2026-12-04: open rate items, no-browser pass
+
+Freddie Mac PMMS (freddiemac.com/pmms, read 2026-12-04): 30-year 7.21% as of December 3, 2026, unchanged from Nov 25; 15-year 6.50%. App on this branch still shows November 19, 2026 / 7.28%. Live site value not checked (no main branch in this clone).
+
+| Item | Finding | Source type | Status |
+|---|---|---|---|
+| Fulton County general fund | 8.87 mills adopted Oct 7, 2026 | Official (fultoncountyga.gov news, Oct 8, 2026) | County part VERIFIED |
+| Fulton 2026 bills | Temporary bills on 2025 millage rates, court-authorized Aug 4, 2026 | Official (fultoncountyga.gov news, Aug 14, 2026) | Explains missing final 2026 composite |
+| Fulton County Schools | 18.08 tentatively adopted (17.08 in 2025) | News only | OPEN, adoption not found |
+| City of Atlanta tax year 2026 (FY2027) | Ordinance 26-O-1238 listed as held pending FY2027 budget on the June 24, 2026 agenda; rates not in text | Official agenda | OPEN |
+| Gwinnett County general fund | 6.95 mills adopted 2026 | Official (gwinnettcounty.com news) | County part VERIFIED; Duluth city 2026 rate still OPEN |
+| Gwinnett BOE | 20.15 tentatively adopted (18.70 M&O, 1.45 debt) | Third-party summary | OPEN |
+| Forsyth | 2026 proposal kept bond 0.300 and fire 2.805; adoption Aug 6, 2026 | News | District 001 already matched to issued 2026 bill (24.458); legacy options remain unverified |
+| Jonesboro | Council kept 9 mills for FY27, 5-2 vote, rejected 10 mills | News (Clayton News-Daily); official minutes not found | App 9.000 MATCHES news; official record OPEN |
+| Paulding county | FY2027 budget hearing July 29, 2026 presented M&O 4.3, bond 0.8, fire 2.1 unchanged; rate to be set Aug 11, 2026 | Official alert (set date); third-party summary (rates) | App MATCHES proposal; adoption record OPEN |
+| Dorchester | Auditor page posts no 2026 millage chart | Official | OPEN; all Dorchester options are legacy |
+
+Launch implication: markets whose buyer options include legacy (unverified) rates cannot pass the rate gate as built. Options: hide legacy options at launch, or keep those markets in coming soon. Decision needed from A2.
