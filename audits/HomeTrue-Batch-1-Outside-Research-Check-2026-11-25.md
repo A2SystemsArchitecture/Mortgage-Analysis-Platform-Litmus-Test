@@ -168,3 +168,16 @@ Freddie Mac PMMS (freddiemac.com/pmms, read 2026-12-04): 30-year 7.21% as of Dec
 | Dorchester | Auditor page posts no 2026 millage chart | Official | OPEN; all Dorchester options are legacy |
 
 Launch implication: markets whose buyer options include legacy (unverified) rates cannot pass the rate gate as built. Options: hide legacy options at launch, or keep those markets in coming soon. Decision needed from A2.
+
+## Update 2026-12-04 (13:45): fixes for the four mixed markets
+
+| Market / option | Finding | Source | Result |
+|---|---|---|---|
+| Gwinnett / Duluth | City 2026 rate 6.551 mills | Official: duluthga.net History of Millage Rates | VERIFIED. County bill 31.6 already sourced. Option can move to 2026. |
+| Gwinnett / Suwanee | County-bill total 31.6 with city 0.00 on county bill (Tax Commissioner 2026 table). City 4.93 assumed in FY2027 budget (city news release); adoption scheduled Sept 22, 2026 | Official (assumption) + third-party meeting summary (adoption) | City adoption record still needed |
+| Forsyth / District 001 | County M&O 4.727, bond 0.300, fire 2.805 adopted at Aug 6, 2026 meeting; official meeting summary: millage resolution "Approved as Presented" | Official: forsythco.com news and Aug 6 meeting summary | App 24.458 composite MATCHES (with school 15.208 + 1.418 from the issued 2026 bill) |
+| Forsyth / Cumming, Unincorporated (legacy) | Cumming levies no city property tax (official city page, already in app notes) | Official | Fix: replace both legacy options with the verified county composite, after confirming Cumming parcels sit in a district that pays the 2.805 fire levy |
+| Dawson / county | 5.463 kept for 2026, adopted Aug 20, 2026, 4-0 | Third-party minutes summary | Official minutes needed |
+| Dawson / Dawsonville, Unincorporated (legacy) | Dawsonville 2026 city levy rolled back to zero (official minutes, already in app notes) | Official | Fix: replace legacy options with county + school composite once district list and school 10.800 adoption confirmed |
+| Lumpkin / Unincorporated (legacy) | County published intent to roll back the 2026 unincorporated rate to 7.732 | News (Dahlonega Nugget, Aug 27, 2026) | Needs final Resolution 2026-57 text |
+| Lumpkin / Dahlonega (legacy) | Duplicate of the verified 2026 Dahlonega option | App review | Fix: remove |
